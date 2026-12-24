@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "meter3")(type "KiCad")(uri "${KIPRJMOD}/meter3.pretty")(options "")(descr "ZMPT101B"))
+)
