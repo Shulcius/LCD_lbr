@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "lv_stand")(type "KiCad")(uri "${KIPRJMOD}/../lv_stand.pretty")(options "")(descr "stand"))
+)

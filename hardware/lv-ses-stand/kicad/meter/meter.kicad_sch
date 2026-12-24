@@ -1,0 +1,171 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (generator_version "9.0")
+  (uuid "3f77d5b0-f652-4d51-8b39-6f8a998c9c0e")
+  (paper "A3")
+  (title_block (title "Гнёзда тока фазы A и напряжения Uab") (date "2026-12-24") (rev "1") (company "lv-ses-stand"))
+  (lib_symbols
+    (symbol "Connector_Generic:Conn_01x01"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x01_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -1.27)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+  )
+  (symbol (lib_id "Connector_Generic:Conn_01x01") (at 25.00 30.00 0) (unit 1)
+        (in_bom yes) (on_board yes) (dnp no)
+        (uuid "8fd3558e-5c86-4976-831d-8ed589f65549")
+        (property "Reference" "J1" (at 25.00 24.92 0) (effects (font (size 1.27 1.27))))
+        (property "Value" "IA_IN" (at 25.00 35.08 0) (effects (font (size 1.27 1.27))))
+        (property "Footprint" "Connector:Banana_Jack_1Pin" (at 25.00 30.00 0) (effects (font (size 1.27 1.27)) hide))
+        (property "Datasheet" "~" (at 25.00 30.00 0) (effects (font (size 1.27 1.27)) hide))
+        (pin "1" (uuid "56d4165b-8006-45f2-a90f-2fd8199208c9"))
+        (instances (project "meter" (path "/" (reference "J1") (unit 1))))
+      )(symbol (lib_id "Connector_Generic:Conn_01x01") (at 55.00 30.00 0) (unit 1)
+        (in_bom yes) (on_board yes) (dnp no)
+        (uuid "c2b831f7-39ab-4b5f-b5bf-2553d1e39921")
+        (property "Reference" "J2" (at 55.00 24.92 0) (effects (font (size 1.27 1.27))))
+        (property "Value" "IA_OUT" (at 55.00 35.08 0) (effects (font (size 1.27 1.27))))
+        (property "Footprint" "Connector:Banana_Jack_1Pin" (at 55.00 30.00 0) (effects (font (size 1.27 1.27)) hide))
+        (property "Datasheet" "~" (at 55.00 30.00 0) (effects (font (size 1.27 1.27)) hide))
+        (pin "1" (uuid "fd96fd80-b1ee-4898-abda-2e69d2776a7c"))
+        (instances (project "meter" (path "/" (reference "J2") (unit 1))))
+      )(symbol (lib_id "Connector_Generic:Conn_01x01") (at 25.00 55.00 0) (unit 1)
+        (in_bom yes) (on_board yes) (dnp no)
+        (uuid "d529bdc8-cdcb-4d7e-a248-0b91ac6e5959")
+        (property "Reference" "J3" (at 25.00 49.92 0) (effects (font (size 1.27 1.27))))
+        (property "Value" "UA" (at 25.00 60.08 0) (effects (font (size 1.27 1.27))))
+        (property "Footprint" "Connector:Banana_Jack_1Pin" (at 25.00 55.00 0) (effects (font (size 1.27 1.27)) hide))
+        (property "Datasheet" "~" (at 25.00 55.00 0) (effects (font (size 1.27 1.27)) hide))
+        (pin "1" (uuid "09f9a2c6-cc82-498a-9205-a91079a97699"))
+        (instances (project "meter" (path "/" (reference "J3") (unit 1))))
+      )(symbol (lib_id "Connector_Generic:Conn_01x01") (at 55.00 55.00 0) (unit 1)
+        (in_bom yes) (on_board yes) (dnp no)
+        (uuid "55b22251-eeaa-4e6d-b694-d4e9fa24e62f")
+        (property "Reference" "J4" (at 55.00 49.92 0) (effects (font (size 1.27 1.27))))
+        (property "Value" "UB" (at 55.00 60.08 0) (effects (font (size 1.27 1.27))))
+        (property "Footprint" "Connector:Banana_Jack_1Pin" (at 55.00 55.00 0) (effects (font (size 1.27 1.27)) hide))
+        (property "Datasheet" "~" (at 55.00 55.00 0) (effects (font (size 1.27 1.27)) hide))
+        (pin "1" (uuid "7b251c3d-e4dc-4a73-9af2-74a6b8038e95"))
+        (instances (project "meter" (path "/" (reference "J4") (unit 1))))
+      )
+  (global_label "IA_IN" (shape passive) (at 19.92 30.00 0)
+          (effects (font (size 1.27 1.27)) (justify left))
+          (uuid "9c3eb057-bf45-4179-a623-e759017a6a9b"))(global_label "IA_OUT" (shape passive) (at 49.92 30.00 0)
+          (effects (font (size 1.27 1.27)) (justify left))
+          (uuid "792bcc68-210c-49a2-af07-78ff93c32b39"))(global_label "UA" (shape passive) (at 19.92 55.00 0)
+          (effects (font (size 1.27 1.27)) (justify left))
+          (uuid "dc99d3ec-e539-4533-b28e-2020da6107dd"))(global_label "UB" (shape passive) (at 49.92 55.00 0)
+          (effects (font (size 1.27 1.27)) (justify left))
+          (uuid "a9e95de2-3e64-4e5e-a00b-6fbd0d9e421a"))
+  
+  (sheet_instances (path "/" (page "1")))
+)
